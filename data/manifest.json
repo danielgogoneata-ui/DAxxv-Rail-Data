@@ -1,8 +1,8 @@
 {
-  "download_url": "https://github.com/danielgogoneata-ui/DAxxv-Rail-Data/releases/download/gtfs-21e65fefe8751a7647d5/DAxxv_Rail_GTFS_Limburg.zip",
+  "download_url": "https://github.com/danielgogoneata-ui/DAxxv-Rail-Data/releases/download/gtfs-608de4d069558324b061/DAxxv_Rail_GTFS_Limburg.zip",
   "feed_end_date": "20271211",
   "feed_start_date": "20261215",
-  "feed_version": "gtransit_chb:1.0.3:9775",
+  "feed_version": "gtransit_chb:1.0.3:9777",
   "filename": "DAxxv_Rail_GTFS_Limburg.zip",
   "lines": [
     "RE18",
@@ -12,8 +12,8 @@
     "RS18"
   ],
   "schema_version": 1,
-  "sha256": "21e65fefe8751a7647d5a165b6668b2503b2d72e514ace3e32f342f7cc348750",
-  "size_bytes": 135314,
+  "sha256": "608de4d069558324b061e3a44c4103a46021bbad35eac1eb032a7de57199f574",
+  "size_bytes": 135312,
   "source": "https://gtfs.ovapi.nl/openov-nl/gtfs-openov-nl.zip",
   "total_trips": 574,
   "trips_by_line": {
